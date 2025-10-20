@@ -1,0 +1,73 @@
+<style>
+    /* 1. Main app background */
+    .stApp {
+        background-color: #418FDE;
+    }
+
+    /* 2. Sidebar base color */
+    section[data-testid="stSidebar"] {
+        background-color: #1F2B3A;
+        padding: 1rem;
+    }
+
+    /* 3. Sidebar labels/headings to white */
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] h4,
+    section[data-testid="stSidebar"] h5,
+    section[data-testid="stSidebar"] h6,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] .stText {
+        color: white !important;
+    }
+
+    /* 4. Sidebar input boxes, dropdowns, textinputs — make readable */
+    section[data-testid="stSidebar"] input,
+    section[data-testid="stSidebar"] textarea,
+    section[data-testid="stSidebar"] select,
+    section[data-testid="stSidebar"] .stTextInput input {
+        background-color: white !important;
+        color: black !important;
+        border-radius: 5px;
+    }
+
+    /* 5. Fix multiselect specifically */
+    section[data-testid="stSidebar"] .stMultiSelect > div {
+        background-color: white !important;
+        color: black !important;
+    }
+    
+    /* 6. Fix multiselect dropdown options */
+    section[data-testid="stSidebar"] .stMultiSelect [data-baseweb="select"] {
+        background-color: white !important;
+    }
+    
+    /* 7. Fix multiselect selected items (tags) */
+    section[data-testid="stSidebar"] .stMultiSelect [data-baseweb="tag"] {
+        background-color: #e0e0e0 !important;
+        color: black !important;
+    }
+    
+    /* 8. Fix multiselect dropdown text */
+    section[data-testid="stSidebar"] .stMultiSelect [role="option"] {
+        color: black !important;
+    }
+    
+    /* 9. Fix multiselect input text */
+    section[data-testid="stSidebar"] .stMultiSelect input {
+        color: black !important;
+    }
+
+    /* 10. Hide Streamlit top bar */
+    header[data-testid="stHeader"] {
+        background: transparent;
+        visibility: hidden;
+        height: 0px;
+    }
+
+    /* 11. Tighten top padding */
+    .block-container {
+        padding-top: 1rem;
+    }
+</style>
